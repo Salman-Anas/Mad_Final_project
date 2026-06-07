@@ -1,0 +1,47 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file (hides your local Android SDK path)
+local.properties
+
+# Android Studio / IntelliJ IDEA specific files
+.idea/
+*.iml
+*.iws
+.navigation/
+captures/
+
+# Keystore files (Never commit these if they contain your production signing keys!)
+*.jks
+*.keystore
+*.p12
+*.key
+
+# Log Files
+*.log
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# NDK / C++ build files (if you ever add C++ later)
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Profiling and memory dumps
+*.hprof
+
+# Kotlin specific
+*.kotlin_module
+*.kotlin_builtins

@@ -1,0 +1,231 @@
+Item_Name,Category,Serving_Size,Calories_kcal,Protein_g,Carbs_g,Fat_g,Fiber_g,Source
+"Anda (boiled, 1 egg)",Breakfast,50g (1 egg),78,6.5,0.5,5.5,0.0,Local FCT
+"Anda (fried, 1 egg)",Breakfast,55g (1 egg),90,6.0,0.5,7.0,0.0,Local FCT
+Anda bhurji (2 eggs),Breakfast,120g,175,12.0,2.0,13.5,0.5,Local FCT
+Anda paratha (1 paratha + 1 egg),Breakfast,150g,380,11.5,34.0,21.0,2.0,Local FCT
+"Chai (doodh wali, 2 sugar)",Breakfast,240ml (1 cup),90,2.5,13.0,2.0,0.0,Local FCT
+"Chai (doodh wali, no sugar)",Breakfast,240ml (1 cup),50,2.5,5.5,2.0,0.0,Local FCT
+Channay (puri k sath),Breakfast,100g (1 katori),155,8.5,22.0,4.5,8.0,Local FCT
+Cornflakes (doodh k sath),Breakfast,200g (1 bowl),160,4.5,32.0,1.5,1.5,Local FCT
+"Dahi (plain, full fat)",Breakfast,150g (1 katori),110,6.0,10.0,5.5,0.0,Local FCT
+Doodh (full cream),Breakfast,250ml (1 glass),163,8.5,12.0,8.5,0.0,Local FCT
+Doodh pati chai,Breakfast,180ml (1 cup),80,4.0,9.5,3.0,0.0,Local FCT
+Halwa puri (full nashta),Breakfast,1 plate (200g),550,8.0,65.0,30.0,3.0,Local FCT
+"Lassi (meethi, full fat)",Breakfast,300ml (1 glass),180,7.0,24.0,5.5,0.0,Local FCT
+Lassi (namkeen),Breakfast,300ml (1 glass),120,6.5,12.0,4.5,0.0,Local FCT
+Paratha + dahi (sath mein),Breakfast,230g,370,11.0,42.0,17.0,2.5,Local FCT
+Chilli garlic sauce,Condiments,15g (1 tbsp),25,0.5,5.5,0.0,0.5,Local FCT
+"Cooking oil (vegetable, 1 tbsp)",Condiments,14g,124,0.0,0.0,14.0,0.0,Local FCT
+Imli chutney (tamarind),Condiments,30g (2 tbsp),55,0.5,14.0,0.0,0.5,Local FCT
+Pudina chutney (mint),Condiments,30g (2 tbsp),20,1.0,3.5,0.0,1.0,Local FCT
+"Pyaz (raw onion, side)",Condiments,30g (small portion),12,0.4,2.8,0.0,0.5,Local FCT
+Raita (dahi + kheera),Condiments,100g,65,3.5,7.0,2.5,0.5,Local FCT
+Tomato ketchup (Heinz),Condiments,17g (1 tbsp),20,0.0,5.0,0.0,0.0,Curated Packaged
+Aloo chicken salan,Curry / Salan,150g (1 katori),180,12.5,9.0,9.5,2.0,Local FCT
+Aloo gosht salan,Curry / Salan,150g (1 katori),200,13.0,12.0,11.0,2.5,Local FCT
+Aloo ka salan,Curry / Salan,150g (1 katori),175,4.0,24.0,7.5,3.5,Local FCT
+Aloo matar salan,Curry / Salan,150g (1 katori),155,5.0,22.0,5.5,4.5,Local FCT
+Arvi gosht (taro root),Curry / Salan,150g (1 katori),195,14.0,18.0,8.0,4.0,Local FCT
+Baingan ka bharta,Curry / Salan,150g (1 katori),130,3.0,14.0,7.0,4.5,Local FCT
+Bhindi ka salan (okra),Curry / Salan,150g (1 katori),140,3.5,15.0,7.5,5.0,Local FCT
+Chicken karahi,Curry / Salan,150g (1 katori),270,21.0,9.0,16.5,2.0,Local FCT
+Dahi gosht,Curry / Salan,150g (1 katori),230,19.0,7.0,14.5,1.0,Local FCT
+Karela salan (bitter gourd),Curry / Salan,150g (1 katori),110,3.5,12.0,5.5,4.0,Local FCT
+Keema (qeema) salan,Curry / Salan,150g (1 katori),260,22.0,8.0,16.0,1.5,Local FCT
+Keema matar,Curry / Salan,150g (1 katori),240,20.0,12.0,13.5,4.5,Local FCT
+Kofta curry,Curry / Salan,150g (1 katori),265,18.0,10.0,17.5,2.0,Local FCT
+Mutton karahi,Curry / Salan,150g (1 katori),295,20.0,8.0,19.0,1.5,Local FCT
+Nihari (beef),Curry / Salan,200g (1 bowl),370,30.0,10.0,24.0,2.0,Local FCT
+Palak chicken,Curry / Salan,150g (1 katori),190,18.0,8.0,10.5,3.5,Local FCT
+Palak gosht,Curry / Salan,150g (1 katori),210,17.0,8.0,13.0,3.5,Local FCT
+Paya salan (trotters),Curry / Salan,200g (1 bowl),300,22.0,6.0,21.0,0.5,Local FCT
+Saag (sarson da saag),Curry / Salan,200g (1 bowl),160,8.0,18.0,6.0,7.0,Local FCT
+Shahi paneer,Curry / Salan,150g (1 katori),270,12.0,14.0,19.0,2.0,Local FCT
+Tarka dahi (yogurt curry),Curry / Salan,100g (1 katori),110,5.5,8.0,6.5,0.5,Local FCT
+Daal chana (tarka wali),Daal,150g (1 katori),210,10.5,27.0,7.5,9.0,Local FCT
+Daal chawal (combo),Daal,300g (1 plate),380,13.0,66.0,6.5,7.0,Local FCT
+Daal makhani,Daal,150g (1 katori),240,9.0,26.0,11.0,6.5,Local FCT
+Daal mash (urad dal),Daal,150g (1 katori),200,11.0,24.0,7.0,4.0,Local FCT
+Daal masoor (red lentil),Daal,150g (1 katori),175,10.5,24.5,4.5,6.0,Local FCT
+Daal mix (panch daal),Daal,150g (1 katori),190,10.0,26.0,5.0,6.5,Local FCT
+Haleem (beef/chicken),Daal,200g (1 bowl),320,20.0,32.0,12.0,6.0,Local FCT
+"Anda (scrambled / bhurji, 2 eggs)",Dairy & Eggs,120g,175,12.0,2.0,13.5,0.0,Local FCT
+Cream (malai),Dairy & Eggs,30g (2 tbsp),100,1.0,1.5,10.5,0.0,Local FCT
+Desi ghee (1 tbsp),Dairy & Eggs,14g (1 tbsp),123,0.0,0.0,14.0,0.0,Local FCT
+"Makhan (butter, homemade)",Dairy & Eggs,14g (1 tbsp),100,0.0,0.0,11.0,0.0,Local FCT
+Nestle Milkpak (250ml),Dairy & Eggs,250ml (1 pack),163,8.5,11.5,8.5,0.0,Curated Packaged
+"Olpers milk (full cream, 250ml)",Dairy & Eggs,250ml (1 box),163,8.5,12.0,8.5,0.0,Curated Packaged
+Paneer (homemade),Dairy & Eggs,80g,230,14.0,3.0,18.0,0.0,Local FCT
+Barfi (mithai),Desserts & Sweets,50g (2 pcs),200,4.0,28.0,9.0,0.5,Local FCT
+Falooda (with kulfi),Desserts & Sweets,400ml (1 glass),380,8.5,68.0,9.0,2.0,Local FCT
+Gajak (til wala),Desserts & Sweets,30g,145,3.5,19.0,6.5,1.5,Local FCT
+Gulab jamun (1 piece),Desserts & Sweets,50g,150,2.0,25.0,5.0,0.0,Local FCT
+Halwa (atta wala),Desserts & Sweets,100g (1 bowl),300,5.0,40.0,14.0,2.0,Local FCT
+Halwa (gajar ka),Desserts & Sweets,150g (1 bowl),260,4.5,38.0,10.5,3.5,Local FCT
+Halwa (sooji),Desserts & Sweets,100g (1 bowl),280,3.5,38.0,13.0,1.5,Local FCT
+Jalebi (fried in syrup),Desserts & Sweets,60g (4-5 pcs),200,1.5,43.0,3.5,0.5,Local FCT
+Kheer (chawal ki),Desserts & Sweets,150g (1 bowl),195,5.0,32.0,5.5,0.5,Local FCT
+Kulfi (malai),Desserts & Sweets,80g (1 stick),160,4.5,20.0,7.5,0.5,Local FCT
+Ladoo (besan),Desserts & Sweets,40g (1 piece),190,4.5,24.0,9.5,2.0,Local FCT
+Ladoo (boondi),Desserts & Sweets,40g (1 piece),175,3.5,25.0,7.5,0.5,Local FCT
+Panjiri,Desserts & Sweets,50g (3 tbsp),240,5.0,32.0,11.0,3.0,Local FCT
+Pateesa / sohan papdi,Desserts & Sweets,30g (2 pcs),140,2.5,21.0,6.0,0.5,Local FCT
+Rabri (malai wali),Desserts & Sweets,100g (1 bowl),215,6.0,28.0,9.5,0.5,Local FCT
+Ras malai (2 pcs),Desserts & Sweets,120g,220,8.0,26.0,10.0,0.5,Local FCT
+Sewiyaan (meethi),Desserts & Sweets,150g (1 bowl),270,6.5,42.0,8.5,1.0,Local FCT
+Sheer khurma,Desserts & Sweets,150g (1 bowl),300,7.0,44.0,10.5,1.5,Local FCT
+Zarda (meethi chawal),Desserts & Sweets,150g (1 bowl),320,4.0,62.0,8.0,1.0,Local FCT
+Aam ka juice (fresh),Drinks,250ml (1 glass),150,1.0,37.0,0.5,1.5,Local FCT
+"Chai (karak, 2 sugar)",Drinks,200ml (1 cup),85,2.5,12.0,2.0,0.0,Local FCT
+"Doodh (full fat, 1 glass)",Drinks,250ml,163,8.5,12.0,8.5,0.0,Local FCT
+Green tea (sada),Drinks,200ml (1 cup),5,0.0,1.0,0.0,0.0,Local FCT
+Lassi (meethi),Drinks,300ml (1 glass),180,7.0,24.0,5.5,0.0,Local FCT
+Mango milkshake (ghar ka),Drinks,350ml (1 glass),280,7.5,48.0,6.5,1.5,Local FCT
+"Nimbu pani (sada, 2 sugar)",Drinks,300ml (1 glass),85,0.5,22.0,0.0,0.0,Local FCT
+"Rooh Afza (diluted, 1 glass)",Drinks,300ml (1 glass),100,0.0,25.0,0.0,0.0,Local FCT
+"Sattu (cold drink, 1 glass)",Drinks,300ml,130,5.5,24.0,1.5,3.0,Local FCT
+"Sherbet (rose syrup, diluted)",Drinks,300ml,100,0.0,25.5,0.0,0.0,Local FCT
+Sugarcane juice (gannay ka ras),Drinks,300ml (1 glass),165,0.5,42.0,0.0,0.0,Local FCT
+"7UP (regular, 1 bottle)",Fast Food,500ml,212,0.0,53.0,0.0,0.0,Curated Packaged
+Burger King Whopper,Fast Food,1 burger (270g),660,28.0,49.0,40.0,3.5,Curated Packaged
+"Coke (regular, 1 can)",Fast Food,330ml,139,0.0,35.0,0.0,0.0,Curated Packaged
+Hardees Thickburger (regular),Fast Food,1 burger (220g),580,28.0,40.0,35.0,2.5,Curated Packaged
+Johnny Rockets (cheese burger),Fast Food,1 burger (250g),620,30.0,46.0,36.0,3.0,Curated Packaged
+KFC Hot Wings (6 pcs),Fast Food,6 pcs (240g),480,30.0,20.0,33.0,1.5,Curated Packaged
+KFC Mighty Zinger (double),Fast Food,1 burger (280g),680,35.0,58.0,33.0,3.0,Curated Packaged
+KFC Zinger burger,Fast Food,1 burger (200g),490,24.0,47.0,23.0,2.0,Curated Packaged
+McDonald's Big Mac,Fast Food,1 burger (200g),540,25.0,46.0,29.0,3.0,Curated Packaged
+McDonald's Large Fries,Fast Food,1 large (154g),490,6.5,66.0,23.0,6.0,Curated Packaged
+McDonald's McArabia (chicken),Fast Food,1 wrap (225g),430,23.0,44.0,18.0,3.0,Curated Packaged
+McDonald's McFlurry (Oreo),Fast Food,1 cup (230ml),340,8.0,53.0,11.0,1.0,Curated Packaged
+"Mirinda (orange, 1 can)",Fast Food,330ml,138,0.0,36.0,0.0,0.0,Curated Packaged
+Mountain Dew (1 bottle),Fast Food,500ml,228,0.0,60.0,0.0,0.0,Curated Packaged
+Nando's 1/4 chicken (lemon herb),Fast Food,1 portion (250g),355,42.0,4.0,19.0,1.0,Curated Packaged
+"Pepsi (regular, 1 can)",Fast Food,330ml,150,0.0,41.0,0.0,0.0,Curated Packaged
+"Pizza Hut (cheese pizza, 1 slice)",Fast Food,1 slice (100g),270,12.0,30.0,11.0,2.0,Curated Packaged
+"Aam (mango, 1 medium)",Fruits,200g,130,1.5,34.0,0.5,3.5,Local FCT
+"Akhrot (walnuts, handful)",Fruits,28g,185,4.5,3.8,18.5,2.0,Local FCT
+"Amrood (guava, 1 medium)",Fruits,150g,99,3.5,23.5,1.0,9.0,Local FCT
+"Anaar (pomegranate, half)",Fruits,150g,105,1.5,26.0,1.0,5.0,Local FCT
+"Angoor (grapes, 1 cup)",Fruits,150g,104,1.0,27.0,0.2,1.5,Local FCT
+"Badam (almonds, 10 pcs)",Fruits,14g,82,3.0,3.0,7.0,1.5,Local FCT
+"Kela (banana, 1 medium)",Fruits,120g,107,1.5,27.0,0.4,3.0,Local FCT
+"Khajoor (date, 5 pcs)",Fruits,50g,140,1.2,37.5,0.1,3.5,Local FCT
+Lychee (8-10 pcs),Fruits,100g,66,1.0,16.5,0.4,1.5,Local FCT
+"Nashpati (pear, 1 medium)",Fruits,180g,100,0.5,26.0,0.2,5.5,Local FCT
+"Papita (papaya, 1 cup)",Fruits,145g,62,0.7,16.0,0.4,2.5,Local FCT
+"Pista (pistachios, 20 pcs)",Fruits,14g,79,3.0,4.0,6.5,1.5,Local FCT
+"Seb (apple, 1 medium)",Fruits,180g,93,0.5,24.0,0.3,4.0,Local FCT
+"Tarbooz (watermelon, 1 slice)",Fruits,300g,90,1.5,22.0,0.5,1.0,Local FCT
+Bihari kebab,Kebab,80g (2 pcs),200,14.0,4.0,14.5,1.0,Local FCT
+"Boti kebab (chicken, grilled)",Kebab,80g,128,19.0,2.0,5.0,0.5,Local FCT
+Chapli kebab (beef),Kebab,90g (1 piece),225,14.5,5.0,16.0,1.5,Local FCT
+Kata kat (tawa fry),Kebab,150g (1 portion),290,22.0,6.0,20.0,0.5,Local FCT
+Reshmi kebab,Kebab,80g (2 pcs),190,15.0,5.0,13.0,0.5,Local FCT
+Seekh kebab (beef),Kebab,80g (2 pcs),168,14.5,3.5,11.5,1.0,Local FCT
+Seekh kebab (chicken),Kebab,80g (2 pcs),145,15.0,3.0,8.5,1.0,Local FCT
+Shami kebab,Kebab,60g (1 piece),160,10.0,11.0,8.5,2.5,Local FCT
+Tikka boti (chicken),Kebab,100g,160,24.0,2.0,6.0,0.0,Local FCT
+Barbecue chicken (tikka),Meat Dishes,150g,240,36.0,3.0,9.0,0.5,Local FCT
+Beef steak (desi),Meat Dishes,150g,310,28.0,3.0,20.0,0.5,Local FCT
+Brain masala (magaz),Meat Dishes,100g (1 portion),180,13.0,3.0,13.0,0.0,Local FCT
+Chicken handi,Meat Dishes,200g (1 portion),320,28.0,7.0,20.0,1.5,Local FCT
+Chicken roast (ghar ka),Meat Dishes,150g,280,32.0,5.0,15.0,1.0,Local FCT
+Chicken tikka masala,Meat Dishes,200g (1 portion),310,28.0,10.0,17.5,1.5,Local FCT
+Gurdey (kidney curry),Meat Dishes,100g (1 portion),150,16.0,3.0,8.0,0.5,Local FCT
+Kaleji (chicken/beef liver),Meat Dishes,100g (1 portion),160,17.0,4.0,8.0,1.0,Local FCT
+Mutton chops (grilled),Meat Dishes,120g (2 chops),300,22.0,2.0,23.0,0.5,Local FCT
+Mutton handi (restaurant),Meat Dishes,200g (1 portion),380,26.0,6.0,28.0,1.0,Local FCT
+Peshwari namkeen (mutton),Meat Dishes,150g,370,24.0,4.0,28.0,0.5,Local FCT
+Tandoori chicken (half),Meat Dishes,250g,320,42.0,5.0,14.0,1.0,Local FCT
+Tawa chicken (desi),Meat Dishes,150g,260,26.0,5.0,15.0,1.0,Local FCT
+Dalda vanaspati ghee (1 tbsp),Packaged Foods,14g,124,0.0,0.0,14.0,0.0,Curated Packaged
+Desi shakar (1 tsp),Packaged Foods,5g,19,0.0,5.0,0.0,0.0,Local FCT
+"Jam (National brand, 1 tbsp)",Packaged Foods,20g,52,0.0,13.0,0.0,0.3,Curated Packaged
+Knorr noodles (1 pack cooked),Packaged Foods,75g dry,325,8.0,51.0,10.0,2.0,Curated Packaged
+Maggi noodles (1 pack cooked),Packaged Foods,75g dry,330,8.5,52.0,10.0,2.5,Curated Packaged
+National tomato ketchup (1 tbsp),Packaged Foods,17g,18,0.0,4.5,0.0,0.0,Curated Packaged
+"Nestlé Milo (1 glass, doodh wala)",Packaged Foods,250ml,200,8.0,28.0,5.5,1.5,Curated Packaged
+"Olpers milk (full cream, 1 glass)",Packaged Foods,250ml,163,8.5,12.0,8.5,0.0,Curated Packaged
+"Rooh Afza (undiluted, 2 tbsp)",Packaged Foods,40ml,120,0.0,30.0,0.0,0.0,Curated Packaged
+Shan biryani masala (2 tbsp),Packaged Foods,20g,55,2.0,9.0,1.5,2.5,Curated Packaged
+Slice Mango Drink (1 can),Packaged Foods,250ml,130,0.0,32.0,0.0,0.0,Curated Packaged
+"Tang (orange, 1 glass)",Packaged Foods,250ml,100,0.0,26.0,0.0,0.0,Curated Packaged
+Bombay mix (desi namkeen),Packaged Snacks,50g,250,8.5,28.5,12.0,4.0,Curated Packaged
+Chana jor garam (street),Packaged Snacks,50g (1 cup),175,8.0,28.0,3.5,7.0,Local FCT
+Cheetos (puffed),Packaged Snacks,30g (1 pack),158,2.0,16.0,9.5,0.5,Curated Packaged
+Kurkure (green chutney),Packaged Snacks,30g (1 pack),148,2.0,18.5,7.5,1.0,Curated Packaged
+Lays (Spanish tomato tango),Packaged Snacks,37g (1 pack),193,2.5,19.5,12.0,1.5,Curated Packaged
+Lays (cream & onion),Packaged Snacks,37g (1 pack),195,2.5,20.0,12.0,1.5,Curated Packaged
+"Lays (masala, 1 pack)",Packaged Snacks,37g (1 pack),196,2.5,20.0,12.0,1.5,Curated Packaged
+Lays (salt & vinegar),Packaged Snacks,37g (1 pack),190,2.5,19.5,11.5,1.5,Curated Packaged
+Nimco mix (namkeen),Packaged Snacks,50g (1 pack),255,7.0,30.0,12.0,3.0,Curated Packaged
+Nimco murghabi (sev),Packaged Snacks,30g,148,4.5,17.0,7.0,2.0,Curated Packaged
+Oreo biscuits (1 pack),Packaged Snacks,100g,480,5.0,71.0,20.0,2.5,Curated Packaged
+"Peanut (salted, roasted)",Packaged Snacks,30g (1 small pack),174,7.5,5.0,14.5,2.0,Local FCT
+Peek Freans Rio (cream biscuit),Packaged Snacks,27g (3 biscuits),130,1.5,19.5,5.5,0.5,Curated Packaged
+Pringles (1 serving),Packaged Snacks,28g (about 15 chips),148,1.5,15.0,9.5,1.0,Curated Packaged
+"Pringles (original, 1 tube)",Packaged Snacks,165g (1 can),875,8.5,88.0,56.0,5.0,Curated Packaged
+Shan shami kebab mix (uncooked),Packaged Snacks,50g (2 tbsp),145,6.5,22.0,4.0,3.5,Curated Packaged
+Sooper biscuits (Peak Freans),Packaged Snacks,100g (5-6 biscuits),490,6.5,65.0,23.0,1.5,Curated Packaged
+Wheatable biscuits,Packaged Snacks,100g,430,8.5,68.0,14.0,3.5,Curated Packaged
+Beef biryani,Rice,250g (1 plate),430,21.0,57.0,13.0,2.5,Local FCT
+Biryani (restaurant style),Rice,300g (1 plate),500,24.0,65.0,14.0,3.0,Local FCT
+Chicken biryani (ghar ki),Rice,250g (1 plate),410,22.0,57.0,11.0,2.5,Local FCT
+Khichri (masoor/mash),Rice,200g (1 plate),250,10.0,44.0,4.0,5.0,Local FCT
+Matar pulao,Rice,200g (1 plate),290,8.0,52.0,5.5,4.0,Local FCT
+Mutton biryani,Rice,250g (1 plate),450,20.0,58.0,14.0,2.5,Local FCT
+Plain chawal (boiled rice),Rice,150g (1 plate),195,3.5,43.0,0.5,0.5,Local FCT
+Pulao (chicken),Rice,250g (1 plate),380,18.0,52.0,10.0,2.0,Local FCT
+Pulao (mutton/qeema),Rice,250g (1 plate),420,20.0,52.0,13.0,2.0,Local FCT
+Shahi rice (zarda style),Rice,150g (1 cup),320,4.0,62.0,8.0,1.0,Local FCT
+Zeera rice,Rice,150g (1 plate),210,3.5,44.0,2.5,0.5,Local FCT
+Bakarkhani,Roti / Bread,60g (1 piece),230,5.5,36.0,7.5,1.5,Local FCT
+"Chapati (thin, no oil)",Roti / Bread,35g (1 chapati),100,3.5,19.0,0.8,2.5,Local FCT
+Kulcha (naan bread),Roti / Bread,90g (1 kulcha),260,7.0,46.0,5.5,2.0,Local FCT
+"Naan (butter naan, restaurant)",Roti / Bread,120g (1 naan),360,8.5,52.0,12.0,2.0,Local FCT
+"Naan (tandoor, white flour)",Roti / Bread,100g (1 naan),290,8.0,48.0,6.0,2.5,Local FCT
+Paratha (aloo wala),Roti / Bread,120g (1 paratha),310,6.5,42.0,13.0,3.5,Local FCT
+Paratha (mooli wala),Roti / Bread,110g (1 paratha),270,5.5,34.0,12.0,3.0,Local FCT
+Paratha (pyaz wala),Roti / Bread,100g (1 paratha),280,5.5,36.0,12.5,2.5,Local FCT
+"Paratha (sada, tawa)",Roti / Bread,80g (1 paratha),260,5.0,32.0,12.0,2.0,Local FCT
+Puri (fried),Roti / Bread,40g (1 puri),160,3.0,18.0,9.0,1.0,Local FCT
+"Roti (gehun, ghar ki)",Roti / Bread,40g (1 roti),120,4.0,20.0,1.5,3.0,Local FCT
+"Roti (maida, restaurant)",Roti / Bread,40g (1 roti),130,3.5,22.0,2.0,1.0,Local FCT
+Sheermal (meethi roti),Roti / Bread,80g (1 sheermal),270,6.0,44.0,8.0,1.5,Local FCT
+Aloo chaat,Snacks & Street Food,150g (1 plate),190,4.5,32.0,5.5,4.0,Local FCT
+Bhutta (roasted corn on cob),Snacks & Street Food,100g,95,3.0,19.0,1.0,2.5,Local FCT
+Bread pakora,Snacks & Street Food,80g (1 piece),220,6.0,26.0,10.5,2.0,Local FCT
+Burger (desi style),Snacks & Street Food,150g (1 burger),350,15.0,38.0,16.0,2.5,Local FCT
+"Chaat (chana, street style)",Snacks & Street Food,150g (1 plate),165,7.5,27.0,3.5,6.5,Local FCT
+Corn chaat (boiled corn),Snacks & Street Food,100g (1 bhutta),110,3.5,22.0,1.5,3.0,Local FCT
+Dahi bhalla (2 pcs),Snacks & Street Food,150g,210,8.0,30.0,7.0,3.0,Local FCT
+Dahi puri (gol gappa style),Snacks & Street Food,150g (6 pcs),180,5.5,30.0,5.0,3.5,Local FCT
+Egg roll paratha,Snacks & Street Food,140g (1 roll),355,13.0,38.0,16.0,2.0,Local FCT
+Pakora (aloo),Snacks & Street Food,80g (5-6 pcs),205,4.5,22.0,11.0,2.5,Local FCT
+Pakora (pyaz),Snacks & Street Food,80g (5-6 pcs),190,4.5,19.0,11.0,2.5,Local FCT
+"Pakora (sabzi, fried)",Snacks & Street Food,80g (5-6 pcs),195,5.0,18.0,11.5,2.5,Local FCT
+Pani puri / gol gappa (6 pcs),Snacks & Street Food,120g,160,4.5,28.0,4.0,3.0,Local FCT
+Papri chaat,Snacks & Street Food,150g (1 plate),225,7.0,33.0,8.0,4.0,Local FCT
+Roll paratha (chicken roll),Snacks & Street Food,150g (1 roll),380,17.0,40.0,17.0,2.5,Local FCT
+"Samosa (aloo, fried)",Snacks & Street Food,60g (1 piece),175,3.0,20.0,9.5,2.0,Local FCT
+"Samosa (qeema, fried)",Snacks & Street Food,65g (1 piece),185,6.5,18.0,10.5,1.5,Local FCT
+Shawarma (chicken),Snacks & Street Food,200g (1 wrap),400,22.0,42.0,16.0,3.0,Local FCT
+Shawarma (mutton),Snacks & Street Food,200g (1 wrap),440,20.0,42.0,19.0,3.0,Local FCT
+Spring roll (fried),Snacks & Street Food,70g (2 pcs),180,5.0,20.0,9.0,2.0,Local FCT
+Chicken shorba (ghar ka),Soups & Shorba,250ml (1 bowl),90,10.0,5.0,3.5,0.5,Local FCT
+Daal soup,Soups & Shorba,250ml (1 bowl),120,7.0,18.0,2.5,4.5,Local FCT
+Paya shorba (trotters),Soups & Shorba,250ml (1 bowl),150,12.0,4.0,10.0,0.5,Local FCT
+Tomato soup (ghar ki),Soups & Shorba,250ml (1 bowl),100,3.0,16.0,3.0,2.0,Local FCT
+Yakhni (chicken broth),Soups & Shorba,250ml (1 bowl),65,9.0,2.0,2.5,0.0,Local FCT
+Aloo palak,Vegetables,150g (1 katori),145,5.0,19.0,6.0,4.5,Local FCT
+Baingan (brinjal) salan,Vegetables,150g (1 katori),105,2.5,13.0,5.0,3.5,Local FCT
+Gajar matar salan,Vegetables,150g (1 katori),130,4.5,18.0,5.0,4.5,Local FCT
+Gobhi (phool gobhi salan),Vegetables,150g (1 katori),115,4.5,14.0,4.5,4.5,Local FCT
+Gobhi aloo (mix),Vegetables,150g (1 katori),145,4.5,20.0,5.5,4.5,Local FCT
+Kachnar ki sabzi,Vegetables,150g (1 katori),95,4.0,12.0,3.5,3.5,Local FCT
+Matar (peas) salan,Vegetables,150g (1 katori),145,6.0,20.0,5.0,5.5,Local FCT
+Methi aloo,Vegetables,150g (1 katori),130,4.5,17.0,5.5,4.0,Local FCT
+Mooli ka salan,Vegetables,150g (1 katori),85,2.5,10.0,4.0,3.0,Local FCT
+Tinda salan,Vegetables,150g (1 katori),100,3.0,13.0,4.5,3.5,Local FCT
+Torai / ghiya (lauki) salan,Vegetables,150g (1 katori),90,2.5,11.0,4.0,2.5,Local FCT
